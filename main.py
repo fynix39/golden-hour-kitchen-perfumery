@@ -1,10 +1,11 @@
 import os
 
-TEXT = """Golden Hour — my own J'adore-inspired blend for one 10g bottle, not the proprietary formula.
-Need: 8g perfumer's alcohol, 10ml spray bottle, pipettes, 0.01g scale.
-Base: musk .22g, vanilla .14g, cedar .10g, blackberry .06g.
-Heart: jasmine .20g, tuberose .16g, lily-of-the-valley .12g, rose .12g, freesia .08g, plum .08g, orchid .06g, violet .06g.
-Top: pear .14g, magnolia .10g, peach .10g, mandarin .10g, melon .08g, bergamot .08g.
+TEXT = """Golden Hour 100g — my own J'adore-inspired perfume, not the proprietary formula.
+Need: 100ml spray bottle, pipettes, kitchen scale (1g steps).
+Base (5g): musk 2g, vanilla 1g, cedar 1g, blackberry 1g.
+Heart (10g): jasmine 2g, tuberose 2g, lily-of-the-valley 1g, rose 1g, freesia 1g, orchid 1g, plum 1g, violet 1g.
+Top (7g): pear 2g, melon 1g, magnolia 1g, peach 1g, mandarin 1g, bergamot 1g.
++ 78g perfumer's alcohol. Check: 5+10+7+78=100g.
 Mix: swirl the base oils in the bottle. Add the heart oils, swirling as you go so the florals marry evenly. Finish with the top oils and alcohol, cap and shake 30 seconds.
 Macerate 14 days in the dark, shaking daily in week one.
 Patch test on your inner elbow for 24 hours; skip it if itchy or red. Avoid eyes, broken skin, flames and children.

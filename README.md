@@ -8,8 +8,10 @@ A short DIY perfume recipe inspired by J'adore's public notes — an original
 inspired-by blend, not the proprietary formula. Every named note (pear, melon,
 magnolia, peach, mandarin, bergamot; jasmine, lily-of-the-valley, tuberose,
 freesia, rose, orchid, plum, violet; musk, vanilla, cedar, blackberry) carries
-a gram amount for one small 10g bottle, with a base-to-heart-to-top mixing
-order, a 14-day maceration and a patch-test safety note.
+a whole-gram amount for one 100g bottle, weighed on an ordinary kitchen scale
+(1g steps). Each phase shows its subtotal and an explicit check line
+(5+10+7+78=100g), with a base-to-heart-to-top mixing order, a 14-day
+maceration and a patch-test safety note.
 
 `main.py` (Python standard library only) writes the recipe to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
